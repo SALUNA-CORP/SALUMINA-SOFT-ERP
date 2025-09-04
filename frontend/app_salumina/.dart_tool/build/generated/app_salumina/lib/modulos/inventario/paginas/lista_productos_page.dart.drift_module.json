@@ -1,0 +1,9 @@
+{
+  "elements": {},
+  "imports": [
+    "package:flutter/material.dart",
+    "package:provider/provider.dart",
+    "package:app_salumina/nucleo/ui/layout_futurista.dart",
+    "package:app_salumina/modulos/inventario/estado/estado_inventario.dart"
+  ]
+}

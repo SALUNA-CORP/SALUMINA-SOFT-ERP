@@ -1,0 +1,1 @@
+{"valid_import":true,"imports":[{"uri":"package:drift/drift.dart","transitive":false},{"uri":"package:drift/web.dart","transitive":false}],"elements":[{"kind":"database","name":"BDLocal","dart_name":"BDLocal"},{"kind":"table","name":"tickets_locales","dart_name":"TicketsLocales"},{"kind":"table","name":"cola_eventos","dart_name":"ColaEventos"}]}

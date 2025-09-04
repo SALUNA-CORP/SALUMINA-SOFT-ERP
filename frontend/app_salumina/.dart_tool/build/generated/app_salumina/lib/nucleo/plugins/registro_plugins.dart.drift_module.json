@@ -1,0 +1,7 @@
+{
+  "elements": {},
+  "imports": [
+    "package:flutter/foundation.dart",
+    "package:app_salumina/nucleo/plugins/plugin_erp.dart"
+  ]
+}

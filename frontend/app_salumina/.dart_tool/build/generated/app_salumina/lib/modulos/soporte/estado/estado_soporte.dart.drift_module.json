@@ -1,0 +1,10 @@
+{
+  "elements": {},
+  "imports": [
+    "package:flutter/foundation.dart",
+    "package:provider/provider.dart",
+    "package:app_salumina/nucleo/ui/sidebar_controller.dart",
+    "package:app_salumina/modulos/soporte/datos/modelo_ticket.dart",
+    "package:app_salumina/modulos/soporte/datos/repositorio_soporte_offline.dart"
+  ]
+}

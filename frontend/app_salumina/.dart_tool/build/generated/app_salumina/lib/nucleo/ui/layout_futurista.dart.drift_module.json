@@ -1,0 +1,13 @@
+{
+  "elements": {},
+  "imports": [
+    "package:flutter/material.dart",
+    "package:go_router/go_router.dart",
+    "package:provider/provider.dart",
+    "package:app_salumina/nucleo/plugins/registro_plugins.dart",
+    "package:app_salumina/nucleo/tema/variables_css.dart",
+    "package:app_salumina/nucleo/widgets/tarjeta_glass.dart",
+    "package:app_salumina/nucleo/widgets/animaciones.dart",
+    "package:app_salumina/nucleo/ui/sidebar_controller.dart"
+  ]
+}

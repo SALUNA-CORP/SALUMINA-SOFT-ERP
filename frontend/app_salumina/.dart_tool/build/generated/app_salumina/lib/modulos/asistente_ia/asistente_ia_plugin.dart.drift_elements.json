@@ -1,0 +1,1 @@
+{"valid_import":true,"imports":[{"uri":"package:flutter/foundation.dart","transitive":false},{"uri":"package:flutter/widgets.dart","transitive":false},{"uri":"package:app_salumina/nucleo/plugins/plugin_erp.dart","transitive":false},{"uri":"package:app_salumina/modulos/asistente_ia/paginas/chat_ia_page.dart","transitive":false}],"elements":[]}

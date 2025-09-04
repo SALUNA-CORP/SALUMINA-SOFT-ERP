@@ -1,0 +1,9 @@
+{
+  "elements": {},
+  "imports": [
+    "package:flutter/foundation.dart",
+    "package:flutter/widgets.dart",
+    "package:app_salumina/nucleo/plugins/plugin_erp.dart",
+    "package:app_salumina/modulos/asistente_ia/paginas/chat_ia_page.dart"
+  ]
+}

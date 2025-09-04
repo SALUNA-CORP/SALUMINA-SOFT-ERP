@@ -1,0 +1,8 @@
+{
+  "elements": {},
+  "imports": [
+    "package:flutter/material.dart",
+    "package:provider/provider.dart",
+    "package:app_salumina/nucleo/plugins/registro_plugins.dart"
+  ]
+}

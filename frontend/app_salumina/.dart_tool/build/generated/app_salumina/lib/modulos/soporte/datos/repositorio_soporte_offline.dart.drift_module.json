@@ -1,0 +1,11 @@
+{
+  "elements": {},
+  "imports": [
+    "package:uuid/uuid.dart",
+    "package:drift/drift.dart",
+    "package:supabase_flutter/supabase_flutter.dart",
+    "package:app_salumina/nucleo/offline/bd_local.dart",
+    "package:app_salumina/nucleo/offline/sincronizador.dart",
+    "package:app_salumina/modulos/soporte/datos/modelo_ticket.dart"
+  ]
+}

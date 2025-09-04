@@ -1,0 +1,12 @@
+{
+  "elements": {},
+  "imports": [
+    "package:flutter/material.dart",
+    "package:firebase_auth/firebase_auth.dart",
+    "package:supabase_flutter/supabase_flutter.dart",
+    "package:provider/provider.dart",
+    "package:go_router/go_router.dart",
+    "package:app_salumina/nucleo/ui/layout_futurista.dart",
+    "package:app_salumina/modulos/soporte/estado/estado_soporte.dart"
+  ]
+}

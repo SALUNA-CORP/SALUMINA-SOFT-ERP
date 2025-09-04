@@ -1,0 +1,10 @@
+{
+  "elements": {},
+  "imports": [
+    "package:flutter/foundation.dart",
+    "package:flutter/widgets.dart",
+    "package:app_salumina/nucleo/plugins/plugin_erp.dart",
+    "package:app_salumina/modulos/inventario/paginas/lista_productos_page.dart",
+    "package:app_salumina/modulos/inventario/paginas/nuevo_producto_page.dart"
+  ]
+}

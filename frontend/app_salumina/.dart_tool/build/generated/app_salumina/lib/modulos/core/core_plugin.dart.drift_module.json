@@ -1,0 +1,10 @@
+{
+  "elements": {},
+  "imports": [
+    "package:flutter/foundation.dart",
+    "package:flutter/widgets.dart",
+    "package:app_salumina/nucleo/plugins/plugin_erp.dart",
+    "package:app_salumina/modulos/core/paginas/dashboard_page.dart",
+    "package:app_salumina/modulos/core/paginas/gestor_plugins_page.dart"
+  ]
+}

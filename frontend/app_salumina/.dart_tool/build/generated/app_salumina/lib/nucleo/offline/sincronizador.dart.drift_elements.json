@@ -1,0 +1,1 @@
+{"valid_import":true,"imports":[{"uri":"package:connectivity_plus/connectivity_plus.dart","transitive":false},{"uri":"package:http/http.dart","transitive":false},{"uri":"package:app_salumina/nucleo/offline/bd_local.dart","transitive":false}],"elements":[]}

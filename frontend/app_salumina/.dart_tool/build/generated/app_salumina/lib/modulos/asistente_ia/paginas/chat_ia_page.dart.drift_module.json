@@ -1,0 +1,8 @@
+{
+  "elements": {},
+  "imports": [
+    "package:flutter/material.dart",
+    "package:app_salumina/nucleo/ui/layout_futurista.dart",
+    "package:app_salumina/modulos/asistente_ia/servicios/cliente_ia.dart"
+  ]
+}

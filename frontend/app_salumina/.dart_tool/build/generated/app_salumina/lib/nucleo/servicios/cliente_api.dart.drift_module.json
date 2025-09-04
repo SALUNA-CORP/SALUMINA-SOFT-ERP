@@ -1,0 +1,7 @@
+{
+  "elements": {},
+  "imports": [
+    "package:http/http.dart",
+    "package:firebase_auth/firebase_auth.dart"
+  ]
+}

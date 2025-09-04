@@ -1,0 +1,24 @@
+{
+  "elements": {},
+  "imports": [
+    "package:flutter/material.dart",
+    "package:provider/provider.dart",
+    "package:firebase_core/firebase_core.dart",
+    "package:firebase_auth/firebase_auth.dart",
+    "package:app_salumina/firebase_options.dart",
+    "package:supabase_flutter/supabase_flutter.dart",
+    "package:app_salumina/nucleo/navegacion/rutas.dart",
+    "package:app_salumina/nucleo/tema/tema_futurista.dart",
+    "package:app_salumina/nucleo/plugins/registro_plugins.dart",
+    "package:app_salumina/nucleo/ui/sidebar_controller.dart",
+    "package:app_salumina/nucleo/offline/bd_local.dart",
+    "package:app_salumina/nucleo/offline/sincronizador.dart",
+    "package:app_salumina/modulos/soporte/estado/estado_soporte.dart",
+    "package:app_salumina/modulos/soporte/datos/repositorio_soporte_offline.dart",
+    "package:app_salumina/modulos/core/core_plugin.dart",
+    "package:app_salumina/modulos/inventario/inventario_plugin.dart",
+    "package:app_salumina/modulos/facturacion/facturacion_plugin.dart",
+    "package:app_salumina/modulos/asistente_ia/asistente_ia_plugin.dart",
+    "package:app_salumina/modulos/soporte/soporte_plugin.dart"
+  ]
+}

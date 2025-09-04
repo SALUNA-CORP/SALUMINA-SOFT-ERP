@@ -1,0 +1,500 @@
+{
+  "elements": {
+    "BDLocal": {
+      "id": {
+        "library_uri": "package:app_salumina/nucleo/offline/bd_local.dart",
+        "name": "BDLocal"
+      },
+      "declaration": {
+        "source_uri": "package:app_salumina/nucleo/offline/bd_local.dart",
+        "offset": 1374,
+        "name": "BDLocal"
+      },
+      "references": [
+        {
+          "library_uri": "package:app_salumina/nucleo/offline/bd_local.dart",
+          "name": "tickets_locales"
+        },
+        {
+          "library_uri": "package:app_salumina/nucleo/offline/bd_local.dart",
+          "name": "cola_eventos"
+        }
+      ],
+      "type": "database",
+      "tables": [
+        {
+          "library_uri": "package:app_salumina/nucleo/offline/bd_local.dart",
+          "name": "tickets_locales"
+        },
+        {
+          "library_uri": "package:app_salumina/nucleo/offline/bd_local.dart",
+          "name": "cola_eventos"
+        }
+      ],
+      "views": [],
+      "includes": [],
+      "queries": [],
+      "schema_version": 1,
+      "daos": [],
+      "has_constructor_arg": false
+    },
+    "tickets_locales": {
+      "id": {
+        "library_uri": "package:app_salumina/nucleo/offline/bd_local.dart",
+        "name": "tickets_locales"
+      },
+      "declaration": {
+        "source_uri": "package:app_salumina/nucleo/offline/bd_local.dart",
+        "offset": 129,
+        "name": "TicketsLocales"
+      },
+      "references": [],
+      "type": "table",
+      "columns": [
+        {
+          "sqlType": {
+            "builtin": "string"
+          },
+          "nullable": false,
+          "nameInSql": "id_local",
+          "nameInDart": "idLocal",
+          "declaration": {
+            "source_uri": "package:app_salumina/nucleo/offline/bd_local.dart",
+            "offset": 178,
+            "name": "idLocal"
+          },
+          "typeConverter": null,
+          "clientDefaultCode": null,
+          "defaultArgument": null,
+          "overriddenJsonName": null,
+          "referenceName": null,
+          "documentationComment": null,
+          "constraints": [],
+          "customConstraints": null
+        },
+        {
+          "sqlType": {
+            "builtin": "string"
+          },
+          "nullable": false,
+          "nameInSql": "titulo",
+          "nameInDart": "titulo",
+          "declaration": {
+            "source_uri": "package:app_salumina/nucleo/offline/bd_local.dart",
+            "offset": 254,
+            "name": "titulo"
+          },
+          "typeConverter": null,
+          "clientDefaultCode": null,
+          "defaultArgument": null,
+          "overriddenJsonName": null,
+          "referenceName": null,
+          "documentationComment": null,
+          "constraints": [],
+          "customConstraints": null
+        },
+        {
+          "sqlType": {
+            "builtin": "string"
+          },
+          "nullable": true,
+          "nameInSql": "descripcion",
+          "nameInDart": "descripcion",
+          "declaration": {
+            "source_uri": "package:app_salumina/nucleo/offline/bd_local.dart",
+            "offset": 292,
+            "name": "descripcion"
+          },
+          "typeConverter": null,
+          "clientDefaultCode": null,
+          "defaultArgument": null,
+          "overriddenJsonName": null,
+          "referenceName": null,
+          "documentationComment": null,
+          "constraints": [],
+          "customConstraints": null
+        },
+        {
+          "sqlType": {
+            "builtin": "string"
+          },
+          "nullable": false,
+          "nameInSql": "estado",
+          "nameInDart": "estado",
+          "declaration": {
+            "source_uri": "package:app_salumina/nucleo/offline/bd_local.dart",
+            "offset": 346,
+            "name": "estado"
+          },
+          "typeConverter": null,
+          "clientDefaultCode": null,
+          "defaultArgument": {
+            "elements": [
+              "const ",
+              {
+                "lexeme": "Constant",
+                "import_uri": "package:drift/src/runtime/query_builder/query_builder.dart"
+              },
+              "('abierto')"
+            ]
+          },
+          "overriddenJsonName": null,
+          "referenceName": null,
+          "documentationComment": null,
+          "constraints": [],
+          "customConstraints": null
+        },
+        {
+          "sqlType": {
+            "builtin": "string"
+          },
+          "nullable": false,
+          "nameInSql": "prioridad",
+          "nameInDart": "prioridad",
+          "declaration": {
+            "source_uri": "package:app_salumina/nucleo/offline/bd_local.dart",
+            "offset": 423,
+            "name": "prioridad"
+          },
+          "typeConverter": null,
+          "clientDefaultCode": null,
+          "defaultArgument": {
+            "elements": [
+              "const ",
+              {
+                "lexeme": "Constant",
+                "import_uri": "package:drift/src/runtime/query_builder/query_builder.dart"
+              },
+              "('media')"
+            ]
+          },
+          "overriddenJsonName": null,
+          "referenceName": null,
+          "documentationComment": null,
+          "constraints": [],
+          "customConstraints": null
+        },
+        {
+          "sqlType": {
+            "builtin": "string"
+          },
+          "nullable": false,
+          "nameInSql": "empresa_id",
+          "nameInDart": "empresaId",
+          "declaration": {
+            "source_uri": "package:app_salumina/nucleo/offline/bd_local.dart",
+            "offset": 501,
+            "name": "empresaId"
+          },
+          "typeConverter": null,
+          "clientDefaultCode": null,
+          "defaultArgument": null,
+          "overriddenJsonName": null,
+          "referenceName": null,
+          "documentationComment": null,
+          "constraints": [],
+          "customConstraints": null
+        },
+        {
+          "sqlType": {
+            "builtin": "string"
+          },
+          "nullable": false,
+          "nameInSql": "creado_por",
+          "nameInDart": "creadoPor",
+          "declaration": {
+            "source_uri": "package:app_salumina/nucleo/offline/bd_local.dart",
+            "offset": 542,
+            "name": "creadoPor"
+          },
+          "typeConverter": null,
+          "clientDefaultCode": null,
+          "defaultArgument": null,
+          "overriddenJsonName": null,
+          "referenceName": null,
+          "documentationComment": null,
+          "constraints": [],
+          "customConstraints": null
+        },
+        {
+          "sqlType": {
+            "builtin": "dateTime"
+          },
+          "nullable": false,
+          "nameInSql": "creado_en",
+          "nameInDart": "creadoEn",
+          "declaration": {
+            "source_uri": "package:app_salumina/nucleo/offline/bd_local.dart",
+            "offset": 587,
+            "name": "creadoEn"
+          },
+          "typeConverter": null,
+          "clientDefaultCode": null,
+          "defaultArgument": {
+            "elements": [
+              {
+                "lexeme": "currentDateAndTime",
+                "import_uri": "package:drift/src/runtime/query_builder/query_builder.dart"
+              }
+            ]
+          },
+          "overriddenJsonName": null,
+          "referenceName": null,
+          "documentationComment": null,
+          "constraints": [],
+          "customConstraints": null
+        },
+        {
+          "sqlType": {
+            "builtin": "string"
+          },
+          "nullable": true,
+          "nameInSql": "id_remoto",
+          "nameInDart": "idRemoto",
+          "declaration": {
+            "source_uri": "package:app_salumina/nucleo/offline/bd_local.dart",
+            "offset": 663,
+            "name": "idRemoto"
+          },
+          "typeConverter": null,
+          "clientDefaultCode": null,
+          "defaultArgument": null,
+          "overriddenJsonName": null,
+          "referenceName": null,
+          "documentationComment": null,
+          "constraints": [],
+          "customConstraints": null
+        },
+        {
+          "sqlType": {
+            "builtin": "bool"
+          },
+          "nullable": false,
+          "nameInSql": "sincronizado",
+          "nameInDart": "sincronizado",
+          "declaration": {
+            "source_uri": "package:app_salumina/nucleo/offline/bd_local.dart",
+            "offset": 714,
+            "name": "sincronizado"
+          },
+          "typeConverter": null,
+          "clientDefaultCode": null,
+          "defaultArgument": {
+            "elements": [
+              "const ",
+              {
+                "lexeme": "Constant",
+                "import_uri": "package:drift/src/runtime/query_builder/query_builder.dart"
+              },
+              "(false)"
+            ]
+          },
+          "overriddenJsonName": null,
+          "referenceName": null,
+          "documentationComment": null,
+          "constraints": [],
+          "customConstraints": null
+        }
+      ],
+      "existing_data_class": null,
+      "table_constraints": [
+        {
+          "type": "primary_key",
+          "columns": [
+            "id_local"
+          ]
+        }
+      ],
+      "custom_parent_class": null,
+      "interfaces_for_row_class": [],
+      "fixed_entity_info_name": null,
+      "base_dart_name": "TicketsLocales",
+      "row_class_name": "TicketsLocale",
+      "companion_class_name": null,
+      "without_rowid": false,
+      "strict": false,
+      "write_default_constraints": true,
+      "custom_constraints": [],
+      "attached_indices": []
+    },
+    "cola_eventos": {
+      "id": {
+        "library_uri": "package:app_salumina/nucleo/offline/bd_local.dart",
+        "name": "cola_eventos"
+      },
+      "declaration": {
+        "source_uri": "package:app_salumina/nucleo/offline/bd_local.dart",
+        "offset": 858,
+        "name": "ColaEventos"
+      },
+      "references": [],
+      "type": "table",
+      "columns": [
+        {
+          "sqlType": {
+            "builtin": "int"
+          },
+          "nullable": false,
+          "nameInSql": "id",
+          "nameInDart": "id",
+          "declaration": {
+            "source_uri": "package:app_salumina/nucleo/offline/bd_local.dart",
+            "offset": 903,
+            "name": "id"
+          },
+          "typeConverter": null,
+          "clientDefaultCode": null,
+          "defaultArgument": null,
+          "overriddenJsonName": null,
+          "referenceName": null,
+          "documentationComment": null,
+          "constraints": [
+            {
+              "type": "primary",
+              "is_auto_increment": true
+            }
+          ],
+          "customConstraints": null
+        },
+        {
+          "sqlType": {
+            "builtin": "string"
+          },
+          "nullable": false,
+          "nameInSql": "destino",
+          "nameInDart": "destino",
+          "declaration": {
+            "source_uri": "package:app_salumina/nucleo/offline/bd_local.dart",
+            "offset": 956,
+            "name": "destino"
+          },
+          "typeConverter": null,
+          "clientDefaultCode": null,
+          "defaultArgument": null,
+          "overriddenJsonName": null,
+          "referenceName": null,
+          "documentationComment": null,
+          "constraints": [],
+          "customConstraints": null
+        },
+        {
+          "sqlType": {
+            "builtin": "string"
+          },
+          "nullable": false,
+          "nameInSql": "metodo",
+          "nameInDart": "metodo",
+          "declaration": {
+            "source_uri": "package:app_salumina/nucleo/offline/bd_local.dart",
+            "offset": 1041,
+            "name": "metodo"
+          },
+          "typeConverter": null,
+          "clientDefaultCode": null,
+          "defaultArgument": null,
+          "overriddenJsonName": null,
+          "referenceName": null,
+          "documentationComment": null,
+          "constraints": [],
+          "customConstraints": null
+        },
+        {
+          "sqlType": {
+            "builtin": "string"
+          },
+          "nullable": false,
+          "nameInSql": "payload_json",
+          "nameInDart": "payloadJson",
+          "declaration": {
+            "source_uri": "package:app_salumina/nucleo/offline/bd_local.dart",
+            "offset": 1121,
+            "name": "payloadJson"
+          },
+          "typeConverter": null,
+          "clientDefaultCode": null,
+          "defaultArgument": null,
+          "overriddenJsonName": null,
+          "referenceName": null,
+          "documentationComment": null,
+          "constraints": [],
+          "customConstraints": null
+        },
+        {
+          "sqlType": {
+            "builtin": "int"
+          },
+          "nullable": false,
+          "nameInSql": "reintentos",
+          "nameInDart": "reintentos",
+          "declaration": {
+            "source_uri": "package:app_salumina/nucleo/offline/bd_local.dart",
+            "offset": 1163,
+            "name": "reintentos"
+          },
+          "typeConverter": null,
+          "clientDefaultCode": null,
+          "defaultArgument": {
+            "elements": [
+              "const ",
+              {
+                "lexeme": "Constant",
+                "import_uri": "package:drift/src/runtime/query_builder/query_builder.dart"
+              },
+              "(0)"
+            ]
+          },
+          "overriddenJsonName": null,
+          "referenceName": null,
+          "documentationComment": null,
+          "constraints": [],
+          "customConstraints": null
+        },
+        {
+          "sqlType": {
+            "builtin": "dateTime"
+          },
+          "nullable": false,
+          "nameInSql": "proximo_intento",
+          "nameInDart": "proximoIntento",
+          "declaration": {
+            "source_uri": "package:app_salumina/nucleo/offline/bd_local.dart",
+            "offset": 1243,
+            "name": "proximoIntento"
+          },
+          "typeConverter": null,
+          "clientDefaultCode": null,
+          "defaultArgument": {
+            "elements": [
+              {
+                "lexeme": "currentDateAndTime",
+                "import_uri": "package:drift/src/runtime/query_builder/query_builder.dart"
+              }
+            ]
+          },
+          "overriddenJsonName": null,
+          "referenceName": null,
+          "documentationComment": null,
+          "constraints": [],
+          "customConstraints": null
+        }
+      ],
+      "existing_data_class": null,
+      "table_constraints": [],
+      "custom_parent_class": null,
+      "interfaces_for_row_class": [],
+      "fixed_entity_info_name": null,
+      "base_dart_name": "ColaEventos",
+      "row_class_name": "ColaEvento",
+      "companion_class_name": null,
+      "without_rowid": false,
+      "strict": false,
+      "write_default_constraints": true,
+      "custom_constraints": [],
+      "attached_indices": []
+    }
+  },
+  "imports": [
+    "package:drift/drift.dart",
+    "package:drift/web.dart"
+  ]
+}

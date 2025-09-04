@@ -1,0 +1,7 @@
+{
+  "elements": {},
+  "imports": [
+    "package:app_salumina/nucleo/servicios/cliente_api.dart",
+    "package:app_salumina/modulos/inventario/datos/modelo_producto.dart"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "elements": {},
+  "imports": [
+    "package:flutter/material.dart",
+    "package:app_salumina/nucleo/tema/variables_css.dart"
+  ]
+}

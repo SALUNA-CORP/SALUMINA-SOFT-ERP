@@ -1,0 +1,8 @@
+{
+  "elements": {},
+  "imports": [
+    "package:connectivity_plus/connectivity_plus.dart",
+    "package:http/http.dart",
+    "package:app_salumina/nucleo/offline/bd_local.dart"
+  ]
+}

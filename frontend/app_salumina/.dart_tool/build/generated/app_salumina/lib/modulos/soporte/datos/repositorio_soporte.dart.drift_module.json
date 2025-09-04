@@ -1,0 +1,7 @@
+{
+  "elements": {},
+  "imports": [
+    "package:supabase_flutter/supabase_flutter.dart",
+    "package:app_salumina/modulos/soporte/datos/modelo_ticket.dart"
+  ]
+}

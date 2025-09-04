@@ -1,0 +1,8 @@
+{
+  "elements": {},
+  "imports": [
+    "package:flutter/foundation.dart",
+    "package:app_salumina/modulos/inventario/datos/modelo_producto.dart",
+    "package:app_salumina/modulos/inventario/datos/repositorio_inventario.dart"
+  ]
+}
