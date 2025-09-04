@@ -1,0 +1,25 @@
+# Flutter
+.dart_tool/
+.packages
+.flutter-plugins
+.flutter-plugins-dependencies
+.idea/
+build/
+ios/Pods/
+.gradle/
+android/.gradle/
+pubspec.lock
+
+# Python/FastAPI
+__pycache__/
+.venv/
+venv/
+*.pyc
+
+# Drift/Build
+*.g.dart
+
+# Credenciales
+.env
+infra/.env
+**/firebase_options.dart  # si lo gestionas en CI (si no, quítalo de aquí)
